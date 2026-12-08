@@ -43,7 +43,7 @@ GEMINI_API_KEY = st.secrets.get(
     os.getenv("GEMINI_API_KEY", ""),
 )
 
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 OCR_PROMPT = """You are an OCR assistant for handwritten university answer-sheet cover pages.
 
